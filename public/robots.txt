@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darxx.az/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "short_name": "Darxx",
+  "name": "Darxx Emlak Platformu",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#b1924c",
+  "background_color": "#ffffff"
+}
